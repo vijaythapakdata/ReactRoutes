@@ -33,6 +33,7 @@ const Step2_PeoplePicker: React.FC<IStep2Props> = ({
         ensureUser
         defaultSelectedUsers={[formdata.Admin || ""]}
         onChange={(items) => handleAdminPicker(items, setFormData)}
+       webAbsoluteUrl={context.pageContext.web.absoluteUrl}
       />
 
       {/* Manager (multi-select) */}
@@ -44,6 +45,7 @@ const Step2_PeoplePicker: React.FC<IStep2Props> = ({
         ensureUser
         defaultSelectedUsers={formdata.Manager}
         onChange={(items) => handleManagerPicker(items, setFormData)}
+        webAbsoluteUrl={context.pageContext.web.absoluteUrl}
       />
 
       {/* Back & Next navigation */}

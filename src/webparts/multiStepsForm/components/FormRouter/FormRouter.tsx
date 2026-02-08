@@ -1,6 +1,6 @@
 import * as React from "react";
 import {
-  BrowserRouter as Router,
+ HashRouter as Router,
   Switch,
   Route,
   Redirect
@@ -13,6 +13,10 @@ import Step4_Dropdowns from "../DrodpdownFields/DropdownField";
 import Step5_Attachments from "../AddAttachment/AddAttachment";
 import ProgressBar from "../Progress/Progressbar";
 
+
+// --------------------
+// Wrapper Component
+// --------------------
 const StepWrapper: React.FC<{ step: number; setStep: any }> = ({
   step,
   setStep,
@@ -26,31 +30,21 @@ const StepWrapper: React.FC<{ step: number; setStep: any }> = ({
   return <>{children}</>;
 };
 
+
+// --------------------
+// Main Router
+// --------------------
 const FormRouter: React.FC<any> = (props) => {
 
   const [step, setStep] = React.useState<number>(1);
 
-  // 🔥 Force SPFx page to load /step1
-  React.useEffect(() => {
-    const path = window.location.pathname.toLowerCase();
-
-    if (
-      !path.includes("/step1") &&
-      !path.includes("/step2") &&
-      !path.includes("/step3") &&
-      !path.includes("/step4") &&
-      !path.includes("/step5")
-    ) {
-      window.history.replaceState({}, "", "/step1");
-    }
-  }, []);
-
   return (
-    <Router basename="/">
+    <Router>
       <ProgressBar step={step} />
 
       <Switch>
 
+        {/* Redirect to step 1 */}
         <Route exact path="/">
           <Redirect to="/step1" />
         </Route>
