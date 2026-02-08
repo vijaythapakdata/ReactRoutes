@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-advanced-client-side-solution",
+    "id": "6d016804-12b7-44bb-a3b1-63963be2e638",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SpfxAdvanced description"
+      },
+      "longDescription": {
+        "default": "SpfxAdvanced description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-advanced Feature",
+        "description": "The feature that activates elements of the spfx-advanced solution.",
+        "id": "45f35b93-ade3-4ced-a84d-29b79ba94e59",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-advanced.sppkg"
+  }
+}

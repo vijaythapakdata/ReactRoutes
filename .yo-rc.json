@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "spfx-advanced",
+    "libraryId": "6d016804-12b7-44bb-a3b1-63963be2e638",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "SpfxAdvanced",
+    "solutionShortDescription": "SpfxAdvanced description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
